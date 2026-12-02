@@ -1,0 +1,20 @@
+{
+  "name": "imapclient",
+  "package": "IMAPClient",
+  "version": "1.0.0",
+  "title": "مكتبة imapclient — عميل IMAP للغة APL",
+  "description": "عميل IMAP. كلمات عربية للغة APL تلف حزمة imapclient.",
+  "entry": "imapclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "IMAPClient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "imapclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-imapclient"
+}
